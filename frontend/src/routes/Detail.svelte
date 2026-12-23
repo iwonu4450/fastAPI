@@ -113,7 +113,7 @@
     <h2 class="border-bottom py-2">{question.subject}</h2> 
     <div class="card my-3">
         <div class="card-body">
-             <div class="card-text">
+            <div class="card-text">
                 {@html marked.parse(question.content)}
             </div>
             <div class="d-flex justify-content-end">

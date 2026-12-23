@@ -9,7 +9,7 @@ from domain.user import user_router
 
 app = FastAPI()
 
-#프론트엔드 접속 허용 주소
+# 프론트엔드 접속 허용 주소
 origins = [
     "http://127.0.0.1:5173",
     "http://localhost:5173",
